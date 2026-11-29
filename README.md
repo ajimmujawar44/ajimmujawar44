@@ -340,26 +340,13 @@ The Gemini-powered chatbot may return outdated answers to current-news and recen
 ---
 
 ## ⭐ Thanks for visiting my profile!
-
 <div align="center">
 
-<table width="100%" bgcolor="#FFF0F5" border="0" cellpadding="18">
-<tr>
-<td align="center">
+  <img width="100%" src="./assets/github_quote_box_professional.svg" alt="Discipline builds character, knowledge drives innovation, and purpose creates impact — Ajim Mujawar"/>
 
-<h3>
-💙 <i>"Guided by discipline, driven by knowledge, powered by innovation, and committed to creating meaningful impact."</i>
-</h3>
+  <br/>
 
-<p>
-<b>— Ajim Mujawar</b>
-</p>
-
-</td>
-</tr>
-</table>
-
-<br/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:BE185D,25:9333EA,50:6D28D9,75:4F46E5,100:0891B2&height=85&section=footer"/>
 
 </div>
 
