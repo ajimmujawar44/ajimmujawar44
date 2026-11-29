@@ -349,9 +349,3 @@ The Gemini-powered chatbot may return outdated answers to current-news and recen
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:BE185D,25:9333EA,50:6D28D9,75:4F46E5,100:0891B2&height=85&section=footer"/>
 
 </div>
-
-<!-- MATCHING GRADIENT FOOTER -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:BE185D,25:9333EA,50:6D28D9,75:4F46E5,100:0891B2&height=85&section=footer"/>
-
-</div>
