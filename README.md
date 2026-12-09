@@ -159,13 +159,6 @@
   </a>
 </p>
 
-## ⚠️ Known Chatbot Issue
-
-The Gemini-powered chatbot may return outdated answers to current-news and recent-information questions. Its deployed Gemini model version needs verification, even though Google Search grounding is configured in the backend. [Track the report and investigation](https://github.com/ajimmujawar44/genai-chatbot-projects/issues/3).
-
----
-
-
 # 🐍 Snake Eating Contributions
 
 <p align="center">
