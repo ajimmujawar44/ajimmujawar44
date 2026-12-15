@@ -342,3 +342,10 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:BE185D,25:9333EA,50:6D28D9,75:4F46E5,100:0891B2&height=85&section=footer"/>
 
 </div>
+---
+
+## 🌐 My Portfolio
+
+Explore my portfolio to learn more about my skills, projects, and work in Data Science, AI/ML, Generative AI, and Agentic AI.
+
+🔗 **[Visit My Portfolio](https://ajimmujawar44.github.io/)**
